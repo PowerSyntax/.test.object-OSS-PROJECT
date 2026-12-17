@@ -1,0 +1,10 @@
+[package]
+name = "testobject"
+version = "0.1.0"
+edition = "2021"
+license = "0BSD"
+[[bin]]
+name = "testobject"
+path = "testobject.rs"
+[dependencies]
+serde_json = "1"

@@ -1,0 +1,6 @@
+# TestObject example
+object {"name":"Act","active":true,"items":[1,2]}
+expect /name == "Act"
+expect /active == true
+expect /items/0 == 1
+exists /items
